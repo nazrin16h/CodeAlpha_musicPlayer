@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input[type="range"] {
+    -webkit-appearance: none;
+    /* Chrome, Safari, Opera üçün */
+    width: 100%;
+    height: 6px;
+    background: #ddd;
+    /* track-in arxa fon rəngi */
+    border-radius: 3px;
+    outline: none;
+}
+
+/* Chrome, Safari, Opera üçün track */
+input[type="range"]::-webkit-slider-runnable-track {
+    height: 6px;
+    background: #f472b6;
+    /* məsələn, pink-500 Tailwind rəngi */
+    border-radius: 3px;
+}
+
+/* Firefox üçün track */
+input[type="range"]::-moz-range-track {
+    height: 6px;
+    background: #f472b6;
+    border-radius: 3px;
+}
+
+/* Thumb düymə rəngi */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: #ec4899;
+    /* pink-600 */
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    margin-top: -5px;
+    /* track-in ortasında qalması üçün */
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: #ec4899;
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;}
